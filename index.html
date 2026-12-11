@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home | QueensCleans</title>
+    <meta name="description" content="QueensCleans is a class-project website for a fair cleaning marketplace with a $30 base hourly rate for homes, businesses, and industrial spaces.">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header" id="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html">
+          <img src="images/logo.svg" width="48" height="48" alt="">
+          <span>QueensCleans</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="book-cleaning.html">Book a Cleaning</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="project.html">Project Materials</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="wrap stack">
+        <section id="intro" class="split split-wide">
+          <div>
+            <h1>A fair marketplace for cleaning</h1>
+            <p class="lead">QueensCleans explains a cleaning marketplace where the price is visible, cleaners can negotiate their pay, and the company mediates when the two sides need help.</p>
+            <p>The starting client rate in the plan is $30 per labor hour. Visitors can read the services, see how pay and supplies are meant to work, or request a cleaning.</p>
+            <div class="actions">
+              <a class="button" href="services.html">View cleaning services</a>
+              <a class="button button-secondary" href="book-cleaning.html">Request a cleaning</a>
+            </div>
+          </div>
+          <figure>
+            <img class="diagram" src="images/fair-marketplace.svg" width="320" height="180" alt="Diagram connecting a client, a cleaner, and QueensCleans mediation.">
+            <figcaption>Clients and cleaners deal with each other directly. QueensCleans is there to mediate.</figcaption>
+          </figure>
+        </section>
+
+        <section id="audiences" aria-labelledby="paths-heading">
+          <h2 id="paths-heading">Two ways to use this site</h2>
+          <div class="card-grid">
+            <article class="card" id="for-clients">
+              <h3>For clients</h3>
+              <p>Read which cleaning fits the property, then try the booking form. The form collects a preferred rate at or above the $30 base so a later conversation can start from a clear number.</p>
+              <p><a href="book-cleaning.html">Go to the booking form</a></p>
+            </article>
+            <article class="card" id="for-cleaners">
+              <h3>For prospective cleaners</h3>
+              <p>The pay model, supply allowance, and local-sourcing idea are written out on How It Works. People who want to participate can send a note through the contact form.</p>
+              <p><a href="how-it-works.html">Read how pay works</a></p>
+            </article>
+          </div>
+        </section>
+
+        <section id="welcome-audio" aria-labelledby="welcome-heading">
+          <h2 id="welcome-heading">Welcome</h2>
+          <p id="welcome-script">Hey, welcome to QueensCleans, the fair marketplace for all your cleaning needs!</p>
+          <audio controls preload="metadata" aria-describedby="welcome-script">
+            <source src="media/welcome.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+          </audio>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer" id="site-footer">
+      <div class="wrap">
+        <p>Email: <a href="mailto:contact@queenscleans.com">contact@queenscleans.com</a></p>
+        <p>If you have any questions or comments, please <a href="mailto:contact@queenscleans.com">contact the webmaster</a>.</p>
+        <p class="notice">Notice: This is not a real company, this web site was developed for a class project.</p>
+      </div>
+    </footer>
+  </body>
+</html>

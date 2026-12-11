@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Book a Cleaning | QueensCleans</title>
+    <meta name="description" content="Request residential, commercial, or industrial cleaning from QueensCleans.">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header" id="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html">
+          <img src="images/logo.svg" width="48" height="48" alt="">
+          <span>QueensCleans</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="book-cleaning.html" aria-current="page">Book a Cleaning</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="project.html">Project Materials</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="wrap stack">
+        <section id="booking-intro">
+          <h1>Book a cleaning</h1>
+          <p class="lead">This form shows the details a cleaning request would include: the service, the property, a preferred date, a rate at or above $30 per hour, and who brings supplies.</p>
+          <p class="form-note" id="booking-demo-note">This form does not send, store, or confirm a booking.</p>
+        </section>
+
+        <form id="booking-form" action="#" method="post">
+          <div>
+            <label for="book-name">Name</label>
+            <input id="book-name" name="name" type="text" autocomplete="name" required>
+          </div>
+
+          <div>
+            <label for="book-email">Email</label>
+            <input id="book-email" name="email" type="email" autocomplete="email" required>
+          </div>
+
+          <div>
+            <label for="service-type">Service type</label>
+            <select id="service-type" name="service-type" required>
+              <option value="">Choose a service</option>
+              <option value="residential">Residential cleaning</option>
+              <option value="commercial">Commercial cleaning</option>
+              <option value="industrial">Industrial cleaning</option>
+            </select>
+          </div>
+
+          <fieldset>
+            <legend>Property type or size</legend>
+            <p class="help" id="property-help">Tell us the kind of property and, if you know it, a rough size such as rooms or square feet.</p>
+            <div>
+              <label for="property-type">Property type</label>
+              <select id="property-type" name="property-type" required>
+                <option value="">Choose a property type</option>
+                <option value="home">Home</option>
+                <option value="apartment">Apartment</option>
+                <option value="office">Office or other commercial space</option>
+                <option value="industrial">Industrial space</option>
+              </select>
+            </div>
+            <div>
+              <label for="property-size">Approximate size</label>
+              <input id="property-size" name="property-size" type="text" aria-describedby="property-help">
+            </div>
+          </fieldset>
+
+          <div>
+            <label for="preferred-date">Preferred date</label>
+            <input id="preferred-date" name="preferred-date" type="date" required>
+          </div>
+
+          <div>
+            <label for="preferred-rate">Preferred hourly rate (USD)</label>
+            <p class="help" id="rate-help">The base rate is $30 per labor hour. Enter 30 or a higher number you would like to discuss.</p>
+            <input id="preferred-rate" name="preferred-rate" type="number" min="30" step="1" value="30" required aria-describedby="rate-help">
+          </div>
+
+          <fieldset>
+            <legend>Supply preference</legend>
+            <p class="help" id="supply-help">The plan includes a $5 supply allowance per visit. Choose who would bring the supplies.</p>
+            <div class="choice">
+              <input id="supply-company" name="supply-preference" type="radio" value="company-provides" required>
+              <label for="supply-company">QueensCleans provides the supplies</label>
+            </div>
+            <div class="choice">
+              <input id="supply-cleaner" name="supply-preference" type="radio" value="cleaner-brings">
+              <label for="supply-cleaner">The cleaner brings supplies and receives the allowance</label>
+            </div>
+          </fieldset>
+
+          <div>
+            <label for="book-notes">Notes</label>
+            <textarea id="book-notes" name="notes"></textarea>
+          </div>
+
+          <button type="submit">Submit request</button>
+        </form>
+      </div>
+    </main>
+
+    <footer class="site-footer" id="site-footer">
+      <div class="wrap">
+        <p>Email: <a href="mailto:contact@queenscleans.com">contact@queenscleans.com</a></p>
+        <p>If you have any questions or comments, please <a href="mailto:contact@queenscleans.com">contact the webmaster</a>.</p>
+        <p class="notice">Notice: This is not a real company, this web site was developed for a class project.</p>
+      </div>
+    </footer>
+  </body>
+</html>
